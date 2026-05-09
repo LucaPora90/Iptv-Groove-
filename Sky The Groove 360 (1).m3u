@@ -1,0 +1,309 @@
+#EXTM3U
+#EXTINF:-1,Sky Cinema Uno 
+http://service.myvisio.life:80/live/n1o2hju198d9sall12/u70uank81ni17h/4496.ts
+
+#EXTINF:-1,Sky Cinema Due 
+http://service.myvisio.life:80/live/n1o2hju198d9sall12/u70uank81ni17h/9622.ts
+
+#EXTINF:-1,Sky Cinema Collection 
+http://service.myvisio.life:80/live/n1o2hju198d9sall12/u70uank81ni17h/9595.ts
+
+#EXTINF:-1,Sky Cinema Family 
+http://service.myvisio.life:80/live/n1o2hju198d9sall12/u70uank81ni17h/9584.ts
+
+#EXTINF:-1,Sky Cinema Action 
+http://service.myvisio.life:80/live/n1o2hju198d9sall12/u70uank81ni17h/9596.ts
+
+#EXTINF:-1,Sky Cinema Suspense 
+http://service.myvisio.life:80/live/n1o2hju198d9sall12/u70uank81ni17h/9587.ts
+
+#EXTINF:-1,Sky Cinema Drama 
+http://service.myvisio.life:80/live/n1o2hju198d9sall12/u70uank81ni17h/32107.ts
+
+#EXTINF:-1,Sky Cinema Romance 
+http://service.myvisio.life:80/live/n1o2hju198d9sall12/u70uank81ni17h/24743.ts
+
+#EXTINF:-1,Sky Cinema Comedy 
+http://service.myvisio.life:80/live/n1o2hju198d9sall12/u70uank81ni17h/24744.ts
+
+#EXTINF:-1,Sky Uno 
+http://service.myvisio.life:80/live/n1o2hju198d9sall12/u70uank81ni17h/24746.ts
+
+#EXTINF:-1,Sky Atlantic 
+http://service.myvisio.life:80/live/n1o2hju198d9sall12/u70uank81ni17h/9589.ts
+
+#EXTINF:-1,Sky Serie 
+http://service.myvisio.life:80/live/n1o2hju198d9sall12/u70uank81ni17h/146835.ts
+
+#EXTINF:-1,Sky Investigation 
+http://service.myvisio.life:80/live/n1o2hju198d9sall12/u70uank81ni17h/146840.ts
+
+#EXTINF:-1,Sky Comedy Central 
+http://service.myvisio.life:80/live/n1o2hju198d9sall12/u70uank81ni17h/226821.ts
+
+#EXTINF:-1,MTV Italia 
+http://service.myvisio.life:80/live/n1o2hju198d9sall12/u70uank81ni17h/9609.ts
+
+#EXTINF:-1,History 
+http://service.myvisio.life:80/live/n1o2hju198d9sall12/u70uank81ni17h/48669.ts
+
+#EXTINF:-1,Sky Adventure 
+http://service.myvisio.life:80/live/n1o2hju198d9sall12/u70uank81ni17h/226820.ts
+
+#EXTINF:-1,Sky Documentaries 
+http://service.myvisio.life:80/live/n1o2hju198d9sall12/u70uank81ni17h/146832.ts
+
+#EXTINF:-1,Sky Nature 
+http://service.myvisio.life:80/live/n1o2hju198d9sall12/u70uank81ni17h/146837.ts
+
+#EXTINF:-1,Crime + Inv 
+http://service.myvisio.life:80/live/n1o2hju198d9sall12/u70uank81ni17h/226818.ts
+
+#EXTINF:-1,Gambero Rosso
+http://service.myvisio.life:80/live/n1o2hju198d9sall12/u70uank81ni17h/100.ts
+
+#EXTINF:-1,Caccia e Pesca
+http://service.myvisio.life:80/live/n1o2hju198d9sall12/u70uank81ni17h/98.ts
+
+#EXTINF:-1,Pesca e Caccia
+http://service.myvisio.life:80/live/n1o2hju198d9sall12/u70uank81ni17h/99.ts
+
+#EXTINF:-1,Cartoon Network
+http://service.myvisio.life:80/live/n1o2hju198d9sall12/u70uank81ni17h/50.ts
+
+#EXTINF:-1,Boomerang
+http://service.myvisio.life:80/live/n1o2hju198d9sall12/u70uank81ni17h/105.ts
+
+#EXTINF:-1,NickelOdeon
+http://service.myvisio.life:80/live/n1o2hju198d9sall12/u70uank81ni17h/104.ts
+
+#EXTINF:-1,NickJunior
+http://service.myvisio.life:80/live/n1o2hju198d9sall12/u70uank81ni17h/103.ts
+
+#EXTINF:-1,DeA Kids
+http://service.myvisio.life:80/live/n1o2hju198d9sall12/u70uank81ni17h/102.ts
+
+#EXTINF:-1,Sky Tg 24
+http://service.myvisio.life:80/live/n1o2hju198d9sall12/u70uank81ni17h/104395.ts
+
+
+#EXTINF:-1 tvg-id="SkySport24.it" tvg-name="Sky Sport 24" tvg-logo="http://service.myvisio.life:80/images/2bcb93c48cd3ed807449f7be2e294611.png" group-title="Sport",Sky Sport 24
+http://service.myvisio.life:80/live/n1o2hju198d9sall12/u70uank81ni17h/22.ts
+
+
+#EXTINF:-1 tvg-id="SkySportUno.it" tvg-name="Sky Sport Uno" tvg-logo="http://service.myvisio.life:80/images/c2bf54d3ebf08cdb82414d86873a4ef2.png",Sky Sport Uno
+http://service.myvisio.life:80/live/n1o2hju198d9sall12/u70uank81ni17h/29042.ts
+
+#EXTINF:-1 tvg-id="Sky Sport Calcio HD" tvg-name="Sky Sport Calcio" tvg-logo="http://service.fullapple.me:80/images/246e1890b1bc773653026b094d244051.png",Sky Sport Calcio
+http://service.myvisio.life:80/live/n1o2hju198d9sall12/u70uank81ni17h/4495.ts
+
+#EXTINF:-1 tvg-id="SkySportAction.it" tvg-name="Sky Sport Max" tvg-logo="http://service.myvisio.life:80/images/6e52f03c60fd3c0917535cdeba9b072b.png",Sky Sport Max
+http://service.myvisio.life:80/live/n1o2hju198d9sall12/u70uank81ni17h/150803.ts
+
+#EXTINF:-1 tvg-id="SkySportArena.it" tvg-name="Sky Sport Arena" tvg-logo="http://service.myvisio.life:80/images/4607604facccab8682e775038115c2d8.png",Sky Sport Arena
+http://service.myvisio.life:80/live/n1o2hju198d9sall12/u70uank81ni17h/27954.ts
+
+#EXTINF:-1 tvg-id="SkySportMix.it" tvg-name="Sky Sport Mix" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Sky_Sport_Mix_Logo_2022.svg/512px-Sky_Sport_Mix_Logo_2022.svg.png",Sky Sport Mix
+http://service.myvisio.life:80/live/n1o2hju198d9sall12/u70uank81ni17h/226815.ts
+
+#EXTINF:-1 tvg-id="SkySportTennis.it" tvg-name="Sky Sport Tennis" tvg-logo="http://service.myvisio.life:80/images/81ed9f01f5e6043e50cd95bdeb8af009.png",Sky Sport Tennis
+http://service.myvisio.life:80/live/n1o2hju198d9sall12/u70uank81ni17h/146485.ts
+
+#EXTINF:-1 tvg-id="SkySportF1.it" tvg-name="Sky Sport F1" tvg-logo="http://service.myvisio.life:80/images/0f4c797d14c5c64cb7e8fd7ed5e9cd94.png",Sky Sport F1
+http://service.myvisio.life:80/live/n1o2hju198d9sall12/u70uank81ni17h/4497.ts
+
+#EXTINF:-1 tvg-id="SkySportMotoGP.it" tvg-name="Sky Sport MotoGP" tvg-logo="http://service.myvisio.life:80/images/314a9a576595b9e7aa5bd1c8de1adf39.png",Sky Sport MotoGP
+http://service.myvisio.life:80/live/n1o2hju198d9sall12/u70uank81ni17h/4498.ts
+
+#EXTINF:-1,Sky Sport NBA 
+http://service.myvisio.life:80/live/n1o2hju198d9sall12/u70uank81ni17h/27960.ts
+
+#EXTINF:-1,Sky Sport Golf 
+http://service.myvisio.life:80/live/n1o2hju198d9sall12/u70uank81ni17h/215346.ts
+
+#EXTINF:-1,Sky Sport Legend 
+http://service.myvisio.life:80/live/n1o2hju198d9sall12/u70uank81ni17h/226817.ts
+
+#EXTINF:-1 tvg-id="Eurosport1.it" tvg-name="Eurosport 1" tvg-logo="http://service.myvisio.life:80/images/8b09226975f258b7124e2ce9fed72537.png" group-title="Sport",Eurosport 1
+http://service.myvisio.life:80/live/n1o2hju198d9sall12/u70uank81ni17h/295.ts
+
+#EXTINF:-1 tvg-id="Eurosport2.it" tvg-name="Eurosport 2" tvg-logo="http://service.myvisio.life:80/images/00295a368675482110dbe435465bba33.png" group-title="Sport",Eurosport 2
+http://service.myvisio.life:80/live/n1o2hju198d9sall12/u70uank81ni17h/296.ts
+
+#EXTINF:-1,Sky Sport 251 
+http://service.myvisio.life:80/live/n1o2hju198d9sall12/u70uank81ni17h/9590.ts
+
+#EXTINF:-1,Sky Sport 252 
+http://service.myvisio.life:80/live/n1o2hju198d9sall12/u70uank81ni17h/29043.ts
+
+#EXTINF:-1,Sky Sport 253 
+http://service.myvisio.life:80/live/n1o2hju198d9sall12/u70uank81ni17h/26339.ts
+
+#EXTINF:-1,Sky Sport 254 
+http://service.myvisio.life:80/live/n1o2hju198d9sall12/u70uank81ni17h/26340.ts
+
+#EXTINF:-1,Sky Sport 255 
+http://service.myvisio.life:80/live/n1o2hju198d9sall12/u70uank81ni17h/26341.ts
+
+#EXTINF:-1,Sky Sport 256 
+http://service.myvisio.life:80/live/n1o2hju198d9sall12/u70uank81ni17h/186115.ts
+
+#EXTINF:-1,Sky Sport 257 
+http://service.myvisio.life:80/live/n1o2hju198d9sall12/u70uank81ni17h/186114.ts
+
+#EXTINF:-1,Sky Sport 258 HD
+http://service.myvisio.life:80/live/n1o2hju198d9sall12/u70uank81ni17h/34.ts
+
+#EXTINF:-1,Sky Sport 259 HD
+http://service.myvisio.life:80/live/n1o2hju198d9sall12/u70uank81ni17h/35.ts
+
+#EXTINF:-1,Eventi Napoli Calcio 
+http://service.myvisio.life:80/live/n1o2hju198d9sall12/u70uank81ni17h/49864.ts
+
+#EXTINF:-1,Sky Sport Bar 1 
+http://service.myvisio.life:80/live/n1o2hju198d9sall12/u70uank81ni17h/149163.ts
+
+#EXTINF:-1,Sky Sport Bar 2 
+http://service.myvisio.life:80/live/n1o2hju198d9sall12/u70uank81ni17h/149166.ts
+
+#EXTINF:-1,Eventi Calcio Amazon Prime 
+http://service.myvisio.life:80/live/n1o2hju198d9sall12/u70uank81ni17h/148967.ts
+
+#EXTINF:-1,Zona Serie A 
+http://service.myvisio.life:80/live/n1o2hju198d9sall12/u70uank81ni17h/218931.ts
+
+#EXTINF:-1,Atalanta 
+http://service.myvisio.life:80/live/n1o2hju198d9sall12/u70uank81ni17h/218890.ts
+
+#EXTINF:-1,Bologna 
+http://service.myvisio.life:80/live/n1o2hju198d9sall12/u70uank81ni17h/218892.ts
+
+#EXTINF:-1,Cagliari 
+http://service.myvisio.life:80/live/n1o2hju198d9sall12/u70uank81ni17h/218894.ts
+
+#EXTINF:-1,Como 
+http://service.myvisio.life:80/live/n1o2hju198d9sall12/u70uank81ni17h/218896.ts
+
+#EXTINF:-1,Cremonese 
+http://service.myvisio.life:80/live/n1o2hju198d9sall12/u70uank81ni17h/218898.ts
+
+#EXTINF:-1,Fiorentina 
+http://service.myvisio.life:80/live/n1o2hju198d9sall12/u70uank81ni17h/218900.ts
+
+#EXTINF:-1,Genoa 
+http://service.myvisio.life:80/live/n1o2hju198d9sall12/u70uank81ni17h/218902.ts
+
+#EXTINF:-1,Hellas Verona 
+http://service.myvisio.life:80/live/n1o2hju198d9sall12/u70uank81ni17h/218904.ts
+
+#EXTINF:-1,Inter 
+http://service.myvisio.life:80/live/n1o2hju198d9sall12/u70uank81ni17h/218906.ts
+
+#EXTINF:-1,Juventus 
+http://service.myvisio.life:80/live/n1o2hju198d9sall12/u70uank81ni17h/218908.ts
+
+#EXTINF:-1,Lazio 
+http://service.myvisio.life:80/live/n1o2hju198d9sall12/u70uank81ni17h/218910.ts
+
+#EXTINF:-1,Lecce 
+http://service.myvisio.life:80/live/n1o2hju198d9sall12/u70uank81ni17h/218912.ts
+
+#EXTINF:-1,Milan 
+http://service.myvisio.life:80/live/n1o2hju198d9sall12/u70uank81ni17h/218914.ts
+
+#EXTINF:-1,Napoli 
+http://service.myvisio.life:80/live/n1o2hju198d9sall12/u70uank81ni17h/218918.ts
+
+#EXTINF:-1,Parma 
+http://service.myvisio.life:80/live/n1o2hju198d9sall12/u70uank81ni17h/218920.ts
+
+#EXTINF:-1,Pisa 
+http://service.myvisio.life:80/live/n1o2hju198d9sall12/u70uank81ni17h/218916.ts
+
+#EXTINF:-1,Roma 
+http://service.myvisio.life:80/live/n1o2hju198d9sall12/u70uank81ni17h/218922.ts
+
+#EXTINF:-1,Sassuolo 
+http://service.myvisio.life:80/live/n1o2hju198d9sall12/u70uank81ni17h/218928.ts
+
+#EXTINF:-1,Torino 
+http://service.myvisio.life:80/live/n1o2hju198d9sall12/u70uank81ni17h/218924.ts
+
+#EXTINF:-1,Udinese 
+http://service.myvisio.life:80/live/n1o2hju198d9sall12/u70uank81ni17h/218926.ts
+
+#EXTINF:-1,Inter Tv
+http://service.myvisio.life:80/live/n1o2hju198d9sall12/u70uank81ni17h/83.ts
+
+#EXTINF:-1,Milan Tv
+http://service.myvisio.life:80/live/n1o2hju198d9sall12/u70uank81ni17h/84.ts
+
+#EXTINF:-1,Lazio Channel
+http://service.myvisio.life:80/live/n1o2hju198d9sall12/u70uank81ni17h/87.ts
+
+#EXTINF:-1,Zona Serie B 
+http://service.myvisio.life:80/live/n1o2hju198d9sall12/u70uank81ni17h/219058.ts
+
+#EXTINF:-1,Avellino 
+http://service.myvisio.life:80/live/n1o2hju198d9sall12/u70uank81ni17h/219020.ts
+
+#EXTINF:-1,Bari 
+http://service.myvisio.life:80/live/n1o2hju198d9sall12/u70uank81ni17h/219018.ts
+
+#EXTINF:-1,Carrarese 
+http://service.myvisio.life:80/live/n1o2hju198d9sall12/u70uank81ni17h/219022.ts
+
+#EXTINF:-1,Catanzaro 
+http://service.myvisio.life:80/live/n1o2hju198d9sall12/u70uank81ni17h/219024.ts
+
+#EXTINF:-1,Cesena 
+http://service.myvisio.life:80/live/n1o2hju198d9sall12/u70uank81ni17h/219026.ts
+
+#EXTINF:-1,Empoli 
+http://service.myvisio.life:80/live/n1o2hju198d9sall12/u70uank81ni17h/219030.ts
+
+#EXTINF:-1,Frosinone 
+http://service.myvisio.life:80/live/n1o2hju198d9sall12/u70uank81ni17h/219034.ts
+
+#EXTINF:-1,Juve Stabia 
+http://service.myvisio.life:80/live/n1o2hju198d9sall12/u70uank81ni17h/219044.ts
+
+#EXTINF:-1,Mantova 
+http://service.myvisio.life:80/live/n1o2hju198d9sall12/u70uank81ni17h/219032.ts
+
+#EXTINF:-1,Modena 
+http://service.myvisio.life:80/live/n1o2hju198d9sall12/u70uank81ni17h/219040.ts
+
+#EXTINF:-1,Monza 
+http://service.myvisio.life:80/live/n1o2hju198d9sall12/u70uank81ni17h/219038.ts
+
+#EXTINF:-1,Padova 
+http://service.myvisio.life:80/live/n1o2hju198d9sall12/u70uank81ni17h/219048.ts
+
+#EXTINF:-1,Palermo 
+http://service.myvisio.life:80/live/n1o2hju198d9sall12/u70uank81ni17h/219042.ts
+
+#EXTINF:-1,Pescara 
+http://service.myvisio.life:80/live/n1o2hju198d9sall12/u70uank81ni17h/219028.ts
+
+#EXTINF:-1,Reggiana 
+http://service.myvisio.life:80/live/n1o2hju198d9sall12/u70uank81ni17h/219046.ts
+
+#EXTINF:-1,Sampdoria 
+http://service.myvisio.life:80/live/n1o2hju198d9sall12/u70uank81ni17h/219050.ts
+
+#EXTINF:-1,Spezia 
+http://service.myvisio.life:80/live/n1o2hju198d9sall12/u70uank81ni17h/219054.ts
+
+#EXTINF:-1,Sudtirol 
+http://service.myvisio.life:80/live/n1o2hju198d9sall12/u70uank81ni17h/219056.ts
+
+#EXTINF:-1,Venezia 
+http://service.myvisio.life:80/live/n1o2hju198d9sall12/u70uank81ni17h/219036.ts
+
+#EXTINF:-1,Virtus Entella 
+http://service.myvisio.life:80/live/n1o2hju198d9sall12/u70uank81ni17h/219052.ts
+
+#EXTINF:-1,WWE Network HD
+http://marek2.myvisio.me:80/live/n1o2hju198d9sall12/u70uank81ni17h/134205.ts
+
